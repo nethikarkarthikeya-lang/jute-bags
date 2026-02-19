@@ -113,6 +113,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a onclick="showSection('home')">Home</a>
 <a onclick="showSection('about')">About Us</a>
 <a onclick="showSection('contact')">Contact</a>
+  <a onclick="showSection('purchase')">purchase</a>
+  
 <a onclick="showSection('cart')">Cart (<span id="cart-count">0</span>)</a>
 </nav>
 </header>
@@ -158,9 +160,11 @@ Our mission is to promote sustainable living by reducing plastic use.</p>
 <h2>Your Cart</h2>
 <div id="cart-items"></div>
 <h3>Total: $<span id="total">0</span></h3>
-<button onclick="showSection('payment')">Proceed to Payment</button>
-</section>
+<button onclick="showSection('purchase')">Proceed to purchase</button>
+    <button onclick="showSection('payment')">Proceed to payment</button>
 
+</section>
+    
 <!-- PAYMENT -->
 <section id="payment">
 <h2>Payment</h2>
@@ -298,4 +302,5 @@ updateCartCount();
 
 </body>
 </html>
+
 
